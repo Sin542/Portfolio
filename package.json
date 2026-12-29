@@ -1,0 +1,30 @@
+{
+  "name": "sindhu-portfolio",
+  "version": "3.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "paint": "python3 scripts/paint.py",
+    "lint": "biome lint src",
+    "format": "biome format --write src"
+  },
+  "dependencies": {
+    "@sparticuz/chromium": "153.0.0",
+    "gray-matter": "^4.0.3",
+    "next": "^16.4.6",
+    "next-mdx-remote": "^6.0.0",
+    "puppeteer-core": "^25.18.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^20.17.30",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.188.0",
+    "typescript": "^5.8.3"
+  }
+}
