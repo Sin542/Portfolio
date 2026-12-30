@@ -65,11 +65,7 @@ const siteData = {
   },
   home: {
     about:
-      "Hi, I'm Sindhu C, a BCA graduate from Bangalore with a love for building things with Python.
-
-I studied BCA at University College of Science (2022-2025) and trained in Python Full Stack with AI at TAI Academy. I enjoy understanding how software works, from what people see on the screen to the logic running behind it, and I'm especially curious about AI and machine learning.
-
-I can communicate in English, Kannada, Tamil and Hindi. I'm now looking for an entry-level IT role where I can learn from a good team, take on real problems and keep growing as a developer.",
+      "Hi, I'm Sindhu C, a BCA graduate from Bangalore with a love for building things with Python.\n\nI studied BCA at University College of Science (2022-2025) and trained in Python Full Stack with AI at TAI Academy. I enjoy understanding how software works, from what people see on the screen to the logic running behind it, and I'm especially curious about AI and machine learning.\n\nI can communicate in English, Kannada, Tamil and Hindi. I'm now looking for an entry-level IT role where I can learn from a good team, take on real problems and keep growing as a developer.",
     stats: [
       { value: "8.97", label: "BCA CGPA" },
       { value: "94.5%", label: "Pre-University" },
