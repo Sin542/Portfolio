@@ -16,6 +16,9 @@ export function Footer() {
           <p className="small">
             © {new Date().getFullYear()} {person.name}
           </p>
+                    <p className="small">
+            Based on <a href="https://github.com/umutxyp/Personal-Website">Seven Painted Worlds</a> by umutxyp (MIT)
+          </p>
         </div>
       </div>
     </footer>
