@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Frame, Fx, Heading, Pic, ProjectCard, Reveal, Scene } from "@/components";
+import { Frame, Fx, Heading, Pic, ProjectCard, Reveal, Scene, Walker } from "@/components";
 import { getPinnedNames } from "@/lib/github";
 import { compact, fillStats, getLiveStats, getRepos, renderStats } from "@/lib/live-stats";
 import { person, siteData } from "@/resources";
@@ -35,6 +35,7 @@ export default async function Home() {
           </ul>
         </div>
         <Scene page="home" />
+        <Walker />
       </section>
 
       <div className="wrap">

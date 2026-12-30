@@ -3,6 +3,8 @@
 import type { CSSProperties } from "react";
 import { scenes } from "@/resources";
 import { useTheme } from "./theme";
+import { Walker } from "./Walker";
+import "./walker-places.css";
 
 type Page = keyof typeof scenes.pages;
 type Project = keyof typeof scenes.projects;
@@ -24,20 +26,24 @@ export function Scene({
   const spot = known ?? scenes.pages[page ?? "code"];
   const file = known ? `project-${project}` : `world-${spot.v}`;
   return (
-    <div
-      className={`scene${small ? " small" : ""}`}
-      style={{ "--focus": `${spot.focus * 100}%` } as CSSProperties}
-      aria-hidden="true"
-    >
-      {theme && (
-        <img
-          key={theme}
-          src={`/scenes/${theme}/${file}.svg`}
-          alt=""
-          decoding="async"
-          fetchPriority={page === "home" ? "high" : "auto"}
-        />
-      )}
+    <div className="walk-scene">
+      <div
+        className={`scene${small ? " small" : ""}`}
+        style={{ "--focus": `${spot.focus * 100}%` } as CSSProperties}
+        aria-hidden="true"
+      >
+        {theme && (
+          <img
+            key={theme}
+            src={`/scenes/${theme}/${file}.svg`}
+            alt=""
+            decoding="async"
+            fetchPriority={page === "home" ? "high" : "auto"}
+          />
+        )}
+      </div>
+      {/* the home page already has its own walker */}
+      {page !== "home" && <Walker />}
     </div>
   );
 }

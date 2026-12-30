@@ -1,15 +1,18 @@
 import { person } from "@/resources";
-import { Pic } from "./Pic";
-import { ThemeRow } from "./ThemePicker";
+import { Scene } from "./Scene";
+import { Walker } from "./Walker";
+import "./walker-places.css";
 
 export function Footer() {
   return (
     <footer className="footer">
-      <Pic name="ground" width={2400} height={260} className="ground" />
+      <div className="walk-ground">
+        {/* the same picture as the top of the home page, drawn smaller */}
+        <Scene page="home" small />
+        <Walker />
+      </div>
       <div className="footer-body">
         <div className="wrap">
-          <h4>pick a world</h4>
-          <ThemeRow />
           <p className="small">
             © {new Date().getFullYear()} {person.name}
           </p>

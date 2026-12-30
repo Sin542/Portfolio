@@ -8,3 +8,4 @@ export { Pic } from "./Pic";
 export { ProjectCard } from "./ProjectCard";
 export { Reveal } from "./Reveal";
 export { Scene } from "./Scene";
+export { Walker } from "./Walker";

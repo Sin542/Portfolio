@@ -1,0 +1,46 @@
+/* Lets the walker stand at the foot of the page pictures and of the footer picture. */
+.walk-scene,
+.walk-ground {
+  position: relative;
+}
+
+/* the footer shows the hero's picture, smaller */
+.walk-ground .scene.small {
+  height: clamp(180px, 27vw, 480px);
+  margin: 0;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 0.12) 8%, rgb(0 0 0 / 0.45) 18%, rgb(0 0 0 / 0.82) 28%, #000 38%);
+  mask-image: linear-gradient(to bottom, transparent, rgb(0 0 0 / 0.12) 8%, rgb(0 0 0 / 0.45) 18%, rgb(0 0 0 / 0.82) 28%, #000 38%);
+}
+
+/* blends the foot of the picture into the ground colour under it */
+.walk-ground::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 28%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    color-mix(in srgb, var(--ground) 35%, transparent) 40%,
+    color-mix(in srgb, var(--ground) 75%, transparent) 70%,
+    var(--ground)
+  );
+  pointer-events: none;
+}
+
+.walk-ground .walker-track {
+  --walker-height: clamp(50px, 7vw, 115px);
+  bottom: 6%;
+  z-index: 1;
+}
+
+/* less empty space between the page text and the footer picture */
+.footer {
+  margin-top: 0;
+}
+
+/* the owl sits high in the picture, so its sky fades over a shorter distance */
+html[data-theme="owl"] .walk-ground .scene.small {
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 16%);
+  mask-image: linear-gradient(to bottom, transparent, #000 16%);
+}
