@@ -1,20 +1,20 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./docs/title-dark.svg"><img width="100%" src="./docs/title-light.svg" alt="Personal Website: a portfolio drawn by hand, with seven worlds to pick from"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./docs/title-dark.svg"><img width="100%" src="./docs/title-light.svg" alt="Sindhu C Portfolio: a portfolio drawn by hand, with seven worlds to pick from"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./public/scenes/fox/dark/world-0.svg"><img width="100%" src="./public/scenes/fox/light/world-0.svg" alt="A blue fox on a headland above the sea, a lighthouse on an island behind it"></picture>
 
-**[umutbayraktar.vercel.app](https://umutbayraktar.vercel.app)**
+**[sindhuprofile.vercel.app](https://sindhuprofile.vercel.app)**
 
 </div>
 
 A personal site that lives in a painted world. Under your name lies a whole landscape, built far to near: sky and light, distant land, mist, the middle ground, a real animal standing in it, grass moving in front. The visitor chooses which of seven worlds to see it in, by day or by night, and every page shows that world from its own spot.
 
-It is the site of [Umut Bayraktar](https://github.com/umutxyp), and it is yours to take: change one file and it is about you.
+It is the site of [Sindhu C](https://github.com/Sin542).
 
 ## Seven worlds
 
-The theme picker in the header changes the whole site: the colours, the world under every title, what grows on the cards, the animal on the studio's frame, the land the footer stands on, and what comes off the writing (bubbles by the sea, petals in the garden, dust on the savanna, fireflies at night, leaves in the forest, snow on the ice, sand in the desert). Each world has a day and a night. A link can carry one too: [`?theme=owl&mode=dark`](https://umutbayraktar.vercel.app/?theme=owl&mode=dark).
+The theme picker in the header changes the whole site: the colours, the world under every title, what grows on the cards, the animal on the studio's frame, the land the footer stands on, and what comes off the writing (bubbles by the sea, petals in the garden, dust on the savanna, fireflies at night, leaves in the forest, snow on the ice, sand in the desert). Each world has a day and a night. A link can carry one too: [`?theme=owl&mode=dark`](https://sindhuprofile.vercel.app/?theme=owl&mode=dark).
 
 | | |
 |:---:|:---:|
@@ -25,9 +25,9 @@ The theme picker in the header changes the whole site: the colours, the world un
 
 ## What is in it
 
-- **Home**: your name over the land, your links, a short note, live numbers, your studio and its products, your stack, your pinned repositories.
+- **Home**: your name over the land, your links, a short note, a few numbers, your stack, your pinned repositories.
 - **About**: the longer story, where you have worked, what you work with, where you studied.
-- **Work**: a page for each project, written in Markdown, with a cover that is a live screenshot of the project's own site, and the world with something of that project standing in it: a gramophone for the music bot, a gate thrown open for the anti-censorship app, a balloon and a signpost for the travel app, a watchtower for the moderation bot, a hill of blocks for the Minecraft list, a cherry tree for the anime tracker, a camp for the server list, a telescope for the AI chat.
+- **Work**: a page for each project, written in Markdown, with a cover that is a live screenshot of the project's own site.
 - **Gallery**: those screenshots together.
 - **Open source**: your repositories, read from GitHub, the pinned ones first.
 
@@ -41,8 +41,8 @@ And under it:
 ## Run it
 
 ```bash
-git clone https://github.com/umutxyp/Personal-Website.git
-cd Personal-Website
+git clone https://github.com/Sin542/Portfolio.git
+cd Portfolio
 npm install
 npm run dev        # http://localhost:3000
 ```
