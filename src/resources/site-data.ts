@@ -34,7 +34,7 @@ type Studio = {
 
 const siteData = {
   // Placeholder local URL until this portfolio is deployed online.
-   baseURL: "https://sindhuprofile.vercel.app",
+     baseURL: "https://sindhuprofile.vercel.app",
   keywords: [
     "Sindhu C",
     "Python Full Stack Developer",
