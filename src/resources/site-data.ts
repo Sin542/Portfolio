@@ -61,11 +61,15 @@ const siteData = {
     email: "sindhuc2003@gmail.com",
     languages: ["English", "Kannada", "Tamil", "Hindi"],
     biography:
-      "BCA graduate from Bangalore with a foundation in Python, Java, SQL, and AI/ML. Built a real-time Indian Sign Language translator and completed training in Python Full Stack with AI. Looking for an entry-level IT opportunity.",
+      "Hi, I'm Sindhu C, a BCA graduate from Bangalore with a love for building things with Python.\n\nI studied BCA at University College of Science (2022-2025) and trained in Python Full Stack with AI at TAI Academy. I enjoy understanding how software works, from what people see on the screen to the logic running behind it, and I'm especially curious about AI and machine learning.\n\nI can communicate in English, Kannada, Tamil and Hindi. I'm now looking for an entry-level IT role where I can learn from a good team, take on real problems and keep growing as a developer.",
   },
   home: {
     about:
-      "I am **Sindhu C**, a BCA graduate from Bangalore with a strong academic record and a foundation in Python, Java, SQL, Artificial Intelligence, and Machine Learning. I built a **real-time Indian Sign Language translator** using Python, TensorFlow, OpenCV, and Flask, and completed training in **Python Full Stack with AI** covering core and advanced Python, Django, MySQL, frontend development, and REST APIs. I am seeking an entry-level IT opportunity.",
+      "Hi, I'm Sindhu C, a BCA graduate from Bangalore with a love for building things with Python.
+
+I studied BCA at University College of Science (2022-2025) and trained in Python Full Stack with AI at TAI Academy. I enjoy understanding how software works, from what people see on the screen to the logic running behind it, and I'm especially curious about AI and machine learning.
+
+I can communicate in English, Kannada, Tamil and Hindi. I'm now looking for an entry-level IT role where I can learn from a good team, take on real problems and keep growing as a developer.",
     stats: [
       { value: "8.97", label: "BCA CGPA" },
       { value: "94.5%", label: "Pre-University" },
@@ -76,10 +80,8 @@ const siteData = {
       "Java",
       "HTML",
       "CSS",
-      "Responsive UI Design",
       "Django",
       "Flask",
-      "REST APIs",
       "SQL",
       "MySQL",
       "Machine Learning",
@@ -87,8 +89,6 @@ const siteData = {
       "OpenCV",
       "OOP",
       "Data Structures",
-      "Exception Handling",
-      "File Handling",
     ],
   },
   // No software studio applies, so this section is hidden on the home page.
@@ -112,7 +112,7 @@ const siteData = {
   ] as SocialLink[],
   about: {
     intro:
-      "I am a **BCA graduate** from Bangalore with a strong academic record and a foundation in Python, Java, SQL, Artificial Intelligence, and Machine Learning. I developed a real-time Indian Sign Language detection and translation project using Python, TensorFlow, OpenCV, and Flask, and completed training in **Python Full Stack with AI**. I am a quick learner with problem-solving, communication, and teamwork skills, looking for an entry-level IT opportunity.",
+      "Hi, I'm Sindhu C, a BCA graduate from Bangalore with a love for building things with Python.\n\nI studied BCA at University College of Science (2022-2025) and trained in Python Full Stack with AI at TAI Academy. I enjoy understanding how software works, from what people see on the screen to the logic running behind it, and I'm especially curious about AI and machine learning.\n\nI can communicate in English, Kannada, Tamil and Hindi. I'm now looking for an entry-level IT role where I can learn from a good team, take on real problems and keep growing as a developer.",
     experiences: [
       {
         company: "KJK 2.0, Tumkur University",
