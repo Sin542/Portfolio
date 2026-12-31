@@ -88,19 +88,22 @@ export default async function Project({ params }: Params) {
 
         <Mdx source={fillStats(project.content, stats)} />
 
-        <Reveal as="section" className="section">
-          <Heading line={2}>More work</Heading>
-          <ul className="rows">
-            {others.map((item) => (
-              <li key={item.slug}>
-                <div className="row-head">
-                  <Link href={workPath(item.slug)}>{item.metadata.title}</Link>
-                </div>
-                <p>{fillStats(item.metadata.summary, stats)}</p>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
+        {others.length > 0 && (
+          <Reveal as="section" className="section">
+            <Heading line={2}>More work</Heading>
+            <ul className="rows">
+              {others.map((item) => (
+                <li key={item.slug}>
+                  <div className="row-head">
+                    <Link href={workPath(item.slug)}>{item.metadata.title}</Link>
+                  </div>
+                  <p>{fillStats(item.metadata.summary, stats)}</p>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+        )}
+
         <script
           type="application/ld+json"
           // biome-ignore lint/security/noDangerouslySetInnerHtml: structured data
